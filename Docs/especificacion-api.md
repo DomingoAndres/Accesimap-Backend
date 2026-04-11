@@ -1,0 +1,1 @@
+las conexiones mediante API que ocuapra accesimap, su estructura y funcionamiento.

@@ -1,0 +1,1 @@
+Todo lo relacionado a modelo de datos de accesimap.

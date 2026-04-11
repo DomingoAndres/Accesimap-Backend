@@ -1,0 +1,1 @@
+el patron de diseño y las tecnologías que se usaran para accesimap.
