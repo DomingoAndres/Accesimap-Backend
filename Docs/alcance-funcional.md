@@ -1,1 +1,0 @@
-lo que debe hacer y lo que no debe hacer el sistema de accesimap.
